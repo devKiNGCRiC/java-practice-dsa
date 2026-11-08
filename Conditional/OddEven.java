@@ -10,5 +10,7 @@ public class OddEven {
         }else{
             System.out.print("The Number " + num + " is Odd");
         }
+
+        in.close();
     }
 }

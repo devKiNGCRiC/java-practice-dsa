@@ -9,5 +9,7 @@ public class AddTwoNum{
         int num2 = sc.nextInt();
         int sum = num1 + num2;
         System.out.print("\nThe Sum of" + num1 + " and " + num2 + " is : " + sum);
+
+        sc.close();
     }
 }

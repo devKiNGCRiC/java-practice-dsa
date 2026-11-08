@@ -14,5 +14,6 @@ public class circle {
 
         perimeter = 2*Math.PI*radius;
         System.out.println("Perimeter of the Circle : " + perimeter);
+        in.close();
     }
 }

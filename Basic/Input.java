@@ -9,5 +9,7 @@ class Input {
         System.out.print("\nEnter any Integer Number : ");
         num = s.nextInt();
         System.out.print("\nThe Entered Integer Value is : " + num + "\n\n");
+
+        s.close();
     }
 }

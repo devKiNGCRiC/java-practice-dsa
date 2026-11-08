@@ -12,5 +12,7 @@ public class Reverse {
             num = num/10;
         }
         System.out.print(reverse);
+
+        in.close();
     }
 }

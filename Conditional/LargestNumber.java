@@ -13,5 +13,7 @@ public class LargestNumber {
         }else{
             System.out.print(num2 + " is Larger");
         }
+
+        in.close();
     }
 }
